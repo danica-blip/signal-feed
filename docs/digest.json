@@ -1,24 +1,15 @@
 {
-  "weekOf": "Nov 24 to Nov 30, 2026",
-  "generatedAt": "2026-11-30T23:05:54.231Z",
+  "weekOf": "Dec 1 to Dec 7, 2026",
+  "generatedAt": "2026-12-07T23:33:35.719Z",
   "articles": [
     {
-      "title": "8 Ways to Use AI in Digital Marketing [+ Examples]",
+      "title": "Generative Engine Optimization for Small Business: How to Win With a Small Budget in 2026",
       "author": "HubSpot Blog",
       "source": "HubSpot Blog",
-      "url": "https://blog.hubspot.com/marketing/ai-marketing",
-      "category": "Strategy",
-      "summary": "HubSpot's freshly updated guide (10 days old) lays out the gap every small business owner needs to see: 98% of marketing teams now use AI, but only 10% call their adoption meaningful. It walks through eight concrete use cases, from content creation to campaign analytics, with real data on what's actually moving revenue.",
-      "whyItMatters": "If you're using AI but not seeing results, this tells you exactly where most small teams are leaving time and money on the table."
-    },
-    {
-      "title": "How Small Businesses Are Really Using AI: 5 Eye-Opening Findings",
-      "author": "Michael Stelzner",
-      "source": "Social Media Examiner",
-      "url": "https://www.socialmediaexaminer.com/how-small-businesses-are-really-using-ai-5-eye-opening-findings/",
-      "category": "Strategy",
-      "summary": "Stelzner breaks down findings from Social Media Examiner's 2026 AI Marketing Industry Report, surveying 680+ marketers, most of them small business owners and solo operators. The data tracks daily AI use, platform preferences (including a notable shift from ChatGPT to Claude), and what's coming with AI agents for small teams.",
-      "whyItMatters": "Peer data from people running businesses your size is worth more than any vendor stat. See what's actually working for teams of one to ten."
+      "url": "https://blog.hubspot.com/marketing/generative-engine-optimization-small-business",
+      "category": "Practical",
+      "summary": "GEO is the new SEO, and this piece walks small business owners through exactly how to show up when customers ask AI assistants instead of Google. It covers auditing your current AI visibility, optimizing your Google Business Profile as the foundation, and tracking citations from tools like ChatGPT and Perplexity.",
+      "whyItMatters": "Your next customer might ask ChatGPT who to hire, not search Google. This tells you what to fix so your business gets mentioned."
     },
     {
       "title": "These Marketing Trends Are Helping Small Businesses Get Ahead in 2026",
@@ -26,35 +17,44 @@
       "source": "Entrepreneur",
       "url": "https://www.entrepreneur.com/growing-a-business/marketing-trends-for-small-businesses-to-get-ahead-in-2026/503281",
       "category": "Strategy",
-      "summary": "This piece argues the biggest 2026 shift isn't a new tool, it's a mindset change: winning small businesses stopped treating AI as a faster intern and started treating it as the operating system running their marketing. It covers how discovery now happens across AI assistants and social feeds, not just search results, and what that means for how you show up.",
-      "whyItMatters": "If your marketing still starts with 'write me a caption,' read this. The businesses pulling ahead are thinking bigger than prompts."
+      "summary": "The piece argues that the businesses winning right now have stopped treating AI like a productivity shortcut and started treating it like an operating system, letting AI run production and testing while humans own positioning and brand voice. It also makes the case that the classic marketing funnel is broken, with discovery now scattered across AI assistants, social feeds, and podcasts.",
+      "whyItMatters": "If you are still using AI to write faster but thinking the same old way, this piece reframes the whole game."
     },
     {
-      "title": "Weekly AI Digest: AI News This Week for Small Business | 22 November 2026",
-      "author": "Lilach Bullock",
-      "source": "lilachbullock.com",
-      "url": "https://www.lilachbullock.com/ai-news-this-week-for-small-business-22-november-2026/",
-      "category": "Practical",
-      "summary": "Published the week of November 22, this digest breaks down 20 AI product updates from November 15 to 21, ranked by what actually matters for small businesses right now. Highlights include OpenAI's GPT-6.2 launch, ChatGPT's new Accounting plugin, HighLevel's AI search visibility tool entering beta, and Google adding brand style tools to Gemini.",
-      "whyItMatters": "This is your cheat sheet for the week. Five minutes here saves you from chasing every AI headline and helps you spot the two or three updates worth acting on."
+      "title": "How Small Businesses Are Really Using AI: 5 Eye-Opening Findings",
+      "author": "Michael Stelzner",
+      "source": "Social Media Examiner",
+      "url": "https://www.socialmediaexaminer.com/how-small-businesses-are-really-using-ai-5-eye-opening-findings/",
+      "category": "Strategy",
+      "summary": "Drawing on a survey of 680-plus small business marketers, this piece surfaces what AI use actually looks like on the ground in 2026, including which platforms people are moving to, how they are learning, and why AI agents are the next frontier for small teams. The findings are grounded in real SMB data, not enterprise case studies.",
+      "whyItMatters": "See where other owners like you are putting AI to work, so you can benchmark your own adoption against what is actually moving the needle."
     },
     {
-      "title": "How Small Businesses Plan to Use AI for Holiday Marketing in 2026",
-      "author": "Mailchimp",
-      "source": "Mailchimp",
-      "url": "https://mailchimp.com/resources/ai-holiday-marketing-small-business-2026/",
+      "title": "AI Marketing Automation for Small Businesses: 2026 Guide",
+      "author": "Grow With BA",
+      "source": "growwithba.com",
+      "url": "https://growwithba.com/blog/ai-marketing-automation-smb-guide",
       "category": "Practical",
-      "summary": "Drawing on QuickBooks' 2026 Holiday Shopping Survey, this piece shows that 76% of small businesses plan to use AI in their holiday operations this season, with email and SMS campaigns the top priority. It includes a practical step-by-step approach: draft subject lines and offer angles early, test on smaller segments, then scale the winners into your biggest sends.",
-      "whyItMatters": "The holiday window is open right now. This gives you a simple AI-driven email testing framework you can run before your next send goes out."
+      "summary": "This is a no-fluff operations guide built for SMBs doing $500K to $10M, covering four specific workflows to automate first (ad creative variants, content drafting, lead follow-up, and reporting), a six-tool stack with realistic costs, and a clear 60 to 90 day payback timeline. It also names the six most common ways small businesses waste money on AI and how to avoid each one.",
+      "whyItMatters": "Four workflows, six tools, one honest payback estimate. This is the kind of plan you can actually hand to yourself on a Monday morning."
     },
     {
-      "title": "AI for Small Business Marketing: What Works in 2026",
-      "author": "Builts.ai",
-      "source": "builts.ai",
-      "url": "https://builts.ai/blog/ai-for-small-business-marketing-2026/",
+      "title": "AI for Small Business Marketing (2026): The Six Jobs It Does for an Owner Who Does Their Own Marketing",
+      "author": "Justin McKelvey",
+      "source": "justinmckelvey.com",
+      "url": "https://justinmckelvey.com/blog/ai-for-small-business-marketing",
       "category": "Practical",
-      "summary": "A no-fluff breakdown of the five AI marketing workflows that recover the most time for small teams: content first drafts, image creation, email personalization, ad copy variants, and analytics summaries. Gartner's 2026 benchmark data backs it up, finding teams that edit AI output see 3.4x better engagement than those who publish raw drafts.",
-      "whyItMatters": "Pick one of these five workflows and start this week. That's the whole playbook, and the time savings are real."
+      "summary": "Written by and for owners who handle their own marketing, this piece maps out six repeatable jobs one AI assistant can do every week: drafting Google review replies, writing monthly emails in your voice, turning job photos into social posts, rewriting service pages for AI search, mining customer language from reviews and call notes, and following up on quiet quotes. It also names three things AI should never touch in your marketing.",
+      "whyItMatters": "This is not a tool list. It is a job description for an AI that actually fits how a solo owner or small team works day to day."
+    },
+    {
+      "title": "8 Ways to Use AI in Digital Marketing",
+      "author": "HubSpot Blog",
+      "source": "HubSpot Blog",
+      "url": "https://blog.hubspot.com/marketing/ai-marketing",
+      "category": "Strategy",
+      "summary": "Updated with fresh 2026 State of AI in Marketing data, this piece shows that while 98 percent of marketing teams use AI, only 10 percent call their adoption meaningful, and small businesses lean hardest on AI for drafting copy while enterprise teams use it for strategy and planning. It makes the case for a full-loop approach where AI is woven into every stage of a campaign, not just the first draft.",
+      "whyItMatters": "The gap between using AI and getting results from AI is the story here. Reading this helps you figure out which side of that gap you are on."
     }
   ]
 }
